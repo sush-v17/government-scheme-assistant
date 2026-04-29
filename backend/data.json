@@ -1,0 +1,79 @@
+[
+  {
+    "scheme": "Indira Gandhi National Widow Pension Scheme (IGNWPS)",
+    "eligibility": "Widows aged 40-79 years belonging to BPL households",
+    "benefits": "Monthly pension support",
+    "documents": "Age proof, income certificate, bank details",
+    "category": "Single Women"
+  },
+  {
+    "scheme": "Swadhar Greh Scheme",
+    "eligibility": "Women in difficult circumstances including widows, deserted women",
+    "benefits": "Shelter, food, clothing, legal aid and rehabilitation",
+    "documents": "ID proof, application form",
+    "category": "Single Women"
+  },
+  {
+    "scheme": "Working Women Hostel Scheme",
+    "eligibility": "Single working women, widows, divorced women",
+    "benefits": "Safe and affordable accommodation",
+    "documents": "Employment proof, ID proof",
+    "category": "Single Women"
+  },
+  {
+    "scheme": "National Family Benefit Scheme",
+    "eligibility": "Families below poverty line after death of primary breadwinner",
+    "benefits": "One-time financial assistance",
+    "documents": "Death certificate, income proof",
+    "category": "Single Women"
+  },
+  {
+    "scheme": "Garima Greh Scheme",
+    "eligibility": "Transgender persons",
+    "benefits": "Shelter, skill training, healthcare, legal aid",
+    "documents": "Transgender certificate, ID proof",
+    "category": "Transgender"
+  },
+  {
+    "scheme": "National Portal for Transgender Persons",
+    "eligibility": "Transgender individuals",
+    "benefits": "Identity certificate, welfare scheme access",
+    "documents": "Application form, ID proof",
+    "category": "Transgender"
+  },
+  {
+    "scheme": "SMILE Scheme",
+    "eligibility": "Transgender persons and marginalized individuals",
+    "benefits": "Rehabilitation, education, medical care",
+    "documents": "ID proof",
+    "category": "Transgender"
+  },
+  {
+    "scheme": "Deendayal Disabled Rehabilitation Scheme (DDRS)",
+    "eligibility": "Persons with disabilities including women",
+    "benefits": "Rehabilitation services, education support",
+    "documents": "Disability certificate, ID proof",
+    "category": "Disabled Women"
+  },
+  {
+    "scheme": "ADIP Scheme",
+    "eligibility": "Persons with disabilities",
+    "benefits": "Free assistive devices like wheelchairs, hearing aids",
+    "documents": "Disability certificate, income proof",
+    "category": "Disabled Women"
+  },
+  {
+    "scheme": "National Fellowship for Students with Disabilities",
+    "eligibility": "Disabled students pursuing higher education",
+    "benefits": "Scholarship and financial assistance",
+    "documents": "Disability certificate, academic records",
+    "category": "Disabled Women"
+  },
+  {
+    "scheme": "Accessible India Campaign (Sugamya Bharat Abhiyan)",
+    "eligibility": "Persons with disabilities",
+    "benefits": "Improved accessibility in public spaces",
+    "documents": "Not required",
+    "category": "Disabled Women"
+  }
+]
